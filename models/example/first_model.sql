@@ -1,0 +1,1 @@
+SELECT * FROM parking_voilation_codes   
